@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  position: relative;
+}
+
+.header {
+  margin: 0.1rem;
+  position: relative;
+}
+
+.logo-section {
+  display: inline-block;
+  margin: 0;
+}
+
+.logo-img {
+  width: 2rem;
+  margin-top: 0.6rem;
+  margin-left: 0.5rem;
+  display: inline-block;
+  background: transparent;
+}
+
+.logo-txt {
+  display: inline-block;
+  position: absolute;
+  top: 1.1rem;
+}
+
+.arrow {
+  display: inline-block;
+  position: absolute;
+  top: 1.2rem;
+  left: 7.2rem;
+  width: 5px;
+}
+
+.nav-bar {
+  display: inline-block;
+  margin-left: 45%;
+  position: absolute;
+  top: 0.5rem;
+}
+
+.nav-list {
+  list-style: none;
+}
+
+.list-item {
+  padding: 0.4rem;
+  margin-right: 5rem;
+  display: inline-block;
+  a {
+    text-decoration: none;
+    color: black;
+  }
+}
+
+.signup-section {
+  /* outline: 0.2rem solid rgb(245, 3, 3); */
+  display: inline-block;
+  position: absolute;
+  right: 1rem;
+  top: 0.4rem;
+
+  button {
+    padding: 0.5rem;
+  }
+  button:hover {
+    cursor: pointer;
+  }
+}
+
+.login-btn,
+.signup-btn,
+.help-btn {
+  border-radius: 2rem;
+  border: 1px solid black;
+}
+
+.login-btn {
+  background: black;
+  color: white;
+}
+
+.help-btn {
+  width: 2rem;
+  border-radius: 50%;
+  margin-left: 1rem;
+  padding: 0;
+}
+
+.main {
+    position: absolute;
+    top: 20vh;
+}
+
+.main-text {
+    position: absolute;
+    top: 18vh;
+    left: 10rem;
+    width: 20rem;
+}
+
+.background-img {
+    position: absolute;
+    left: 75rem;
+    top: 10rem;
+    height: 23rem;
+    border-radius: 1rem;
+}
+
+.text-box {
+    position: absolute;
+    left: 76rem;
+    top: 15rem;
+    height: 8rem;
+    width: 15rem;
+    border-radius: 1rem;
+    padding: 0.4rem;
+    background: rgb(197, 225, 235);
+}
